@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Jermain Liu</title>
+  
+  <subtitle>my blog</subtitle>
+  <link href="http://jermainn.github.io/atom.xml" rel="self"/>
+  
+  <link href="http://jermainn.github.io/"/>
+  <updated>2026-11-25T13:48:54.423Z</updated>
+  <id>http://jermainn.github.io/</id>
+  
+  <author>
+    <name>Jermain</name>
+    
+  </author>
+  
+  <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>当傅里叶拿起画笔</title>
+    <link href="http://jermainn.github.io/p/8719.html"/>
+    <id>http://jermainn.github.io/p/8719.html</id>
+    <published>2026-11-25T13:48:54.423Z</published>
+    <updated>2026-11-25T13:48:54.423Z</updated>
+    
+    
+    <summary type="html">manim绘图</summary>
+    
+    
+    
+    
+    <category term="manim" scheme="http://jermainn.github.io/tags/manim/"/>
+    
+    <category term="傅里叶级数" scheme="http://jermainn.github.io/tags/%E5%82%85%E9%87%8C%E5%8F%B6%E7%BA%A7%E6%95%B0/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>温馨，泪目~《姥姥的外孙》</title>
+    <link href="http://jermainn.github.io/p/b509.html"/>
+    <id>http://jermainn.github.io/p/b509.html</id>
+    <published>2024-10-19T12:33:34.000Z</published>
+    <updated>2024-10-19T12:33:34.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;[toc]&lt;/p&gt;
+&lt;p&gt;最近刷视频，刷到的电影解说&lt;/p&gt;
+&lt;p&gt;真的泪目了，温馨，太好哭了，珍惜~&lt;/p&gt;
+
+&lt;div style=&quot;position: relative; width: 100%; height: 0; padding-bottom: 75%;</summary>
+        
+      
+    
+    
+    
+    
+    <category term="影视" scheme="http://jermainn.github.io/tags/%E5%BD%B1%E8%A7%86/"/>
+    
+    <category term="泪目" scheme="http://jermainn.github.io/tags/%E6%B3%AA%E7%9B%AE/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>多系统启动盘制作</title>
+    <link href="http://jermainn.github.io/p/e9c.html"/>
+    <id>http://jermainn.github.io/p/e9c.html</id>
+    <published>2024-03-06T14:07:40.000Z</published>
+    <updated>2024-03-06T14:07:40.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;[toc]&lt;br&gt;当系统引导出现问题，或者需要 windows 系统日常出现问题，无法正常使用。&lt;/p&gt;
+&lt;p&gt;需要进行系统引导修复或者进行 windows 系统重装，这是就需要进行系统 u 盘刻录进行系统引导重装，或者 u 盘刻录为 pe 系统盘。引导进入 pe</summary>
+        
+      
+    
+    
+    
+    
+    <category term="windows" scheme="http://jermainn.github.io/tags/windows/"/>
+    
+    <category term="ventoy" scheme="http://jermainn.github.io/tags/ventoy/"/>
+    
+    <category term="启动盘" scheme="http://jermainn.github.io/tags/%E5%90%AF%E5%8A%A8%E7%9B%98/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>node 版本管理</title>
+    <link href="http://jermainn.github.io/p/d72e.html"/>
+    <id>http://jermainn.github.io/p/d72e.html</id>
+    <published>2024-02-26T13:49:34.000Z</published>
+    <updated>2024-02-26T13:49:34.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;版本管理工具之前有使用到 &lt;code&gt;nvm&lt;/code&gt; ，最近发现了一款新的管理工具 &lt;code&gt;nvs&lt;/code&gt;&lt;br&gt;起因是我想要在 &lt;code&gt;Hexo&lt;/code&gt; 博客中添加豆瓣追剧页面，但是使用 &lt;code&gt;nvm&lt;/code&gt;</summary>
+        
+      
+    
+    
+    
+    
+    <category term="node.js" scheme="http://jermainn.github.io/tags/node-js/"/>
+    
+    <category term="nvm" scheme="http://jermainn.github.io/tags/nvm/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Cmd Markdown 公式指导手册 - 转载</title>
+    <link href="http://jermainn.github.io/p/7b45.html"/>
+    <id>http://jermainn.github.io/p/7b45.html</id>
+    <published>2024-01-25T03:42:03.000Z</published>
+    <updated>2024-01-25T03:42:03.000Z</updated>
+    
+    
+    <summary type="html">&lt;h2 id=&quot;0-说明&quot;&gt;&lt;a href=&quot;#0-说明&quot; class=&quot;headerlink&quot; title=&quot;0 说明&quot;&gt;&lt;/a&gt;0 说明&lt;/h2&gt;&lt;blockquote&gt;
+&lt;p&gt;点击跳转至 &lt;a href=&quot;https://links.jianshu.com/go?to=https%3A%2F%2Fwww.zybuluo.com%2Fmdeditor%3Furl%3Dhttps%3A%2F%2Fwww.zybuluo.com%2Fstatic%2Feditor%2Fmd-help.markdown&quot;&gt;Cmd Markdown 简明语法手册&lt;/a&gt; ，立刻开始 Cmd Markdown 编辑阅读器的记录和写作之旅！&lt;/p&gt;
+&lt;p&gt;转载：&lt;a href=&quot;https://links.jianshu.com/go?to=https%3A%2F%2Fwww.zybuluo.com%2Fcodeep%2Fnote%2F163962%23cmd-markdown-%E5%85%AC%E5%BC%8F%E6%8C%87%E5%AF%BC%E6%89%8B%E5%86%8C&quot;&gt;Cmd Markdown 公式指导手册&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;blockquote&gt;
+&lt;p&gt;本文为 MathJax 在 Cmd Markdown 环境下的语法指引。&lt;/p&gt;
+&lt;p&gt;Cmd Markdown 编辑阅读器支持 $\LaTeX$ 编辑显示支持，例如：&lt;img src=&quot;https://math.jianshu.com/math?formula=%5Csum_%7Bi%3D1%7D%5En%20a_i%3D0&quot; alt=&quot;\sum_{i=1}^n a_i=0&quot;&gt;，访问 &lt;a href=&quot;https://links.jianshu.com/go?to=http%3A%2F%2Fmeta.math.stackexchange.com%2Fquestions%2F5020%2Fmathjax-basic-tutorial-and-quick-reference&quot;&gt;MathJax&lt;/a&gt; 以参考更多使用方法。&lt;/p&gt;
+&lt;/blockquote&gt;</summary>
+    
+    
+    
+    
+    <category term="markdown" scheme="http://jermainn.github.io/tags/markdown/"/>
+    
+    <category term="latex" scheme="http://jermainn.github.io/tags/latex/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Unity3D_IslandSurvival 案例开发</title>
+    <link href="http://jermainn.github.io/p/7cfb.html"/>
+    <id>http://jermainn.github.io/p/7cfb.html</id>
+    <published>2023-12-10T08:40:58.000Z</published>
+    <updated>2023-12-10T08:40:58.000Z</updated>
+    
+    
+    <summary type="html">Unity3D 案例开发</summary>
+    
+    
+    
+    
+    <category term="Unity3D" scheme="http://jermainn.github.io/tags/Unity3D/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>成都游玩</title>
+    <link href="http://jermainn.github.io/p/970e.html"/>
+    <id>http://jermainn.github.io/p/970e.html</id>
+    <published>2023-10-01T16:00:07.000Z</published>
+    <updated>2023-10-01T16:00:07.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h3 id=&quot;春熙路-amp-太古里&quot;&gt;&lt;a href=&quot;#春熙路-amp-太古里&quot; class=&quot;headerlink&quot; title=&quot;春熙路&amp;amp;太古里&quot;&gt;&lt;/a&gt;&lt;a</summary>
+        
+      
+    
+    
+    
+    
+  </entry>
+  
+  <entry>
+    <title>启用 wordpress 博客</title>
+    <link href="http://jermainn.github.io/p/6cc8.html"/>
+    <id>http://jermainn.github.io/p/6cc8.html</id>
+    <published>2023-02-13T03:32:02.000Z</published>
+    <updated>2023-02-13T03:32:02.000Z</updated>
+    
+    
+    <summary type="html">Wordpress 博客，Hexo 博客</summary>
+    
+    
+    
+    
+    <category term="wordpress" scheme="http://jermainn.github.io/tags/wordpress/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>node.js版本管理工具nvm</title>
+    <link href="http://jermainn.github.io/p/36897.html"/>
+    <id>http://jermainn.github.io/p/36897.html</id>
+    <published>2021-03-21T08:48:14.000Z</published>
+    <updated>2021-03-21T08:48:14.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;0-说明&quot;&gt;&lt;a href=&quot;#0-说明&quot; class=&quot;headerlink&quot; title=&quot;0 说明&quot;&gt;&lt;/a&gt;0 说明&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;在搭建hexo博客的时候需要使用&lt;a</summary>
+        
+      
+    
+    
+    
+    
+    <category term="node.js" scheme="http://jermainn.github.io/tags/node-js/"/>
+    
+    <category term="nvm" scheme="http://jermainn.github.io/tags/nvm/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>ArchLinux安装使用</title>
+    <link href="http://jermainn.github.io/p/43220.html"/>
+    <id>http://jermainn.github.io/p/43220.html</id>
+    <published>2021-02-15T11:44:47.000Z</published>
+    <updated>2021-02-15T11:44:47.000Z</updated>
+    
+    
+    <summary type="html">&lt;h2 id=&quot;0-说明&quot;&gt;&lt;a href=&quot;#0-说明&quot; class=&quot;headerlink&quot; title=&quot;0 说明&quot;&gt;&lt;/a&gt;0 说明&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;Arch Linux是通用x86_64 GNU/Linux发行版。Arch采用滚动升级模式，尽全力提供最新的稳定版软件。&lt;/li&gt;
+&lt;/ul&gt;</summary>
+    
+    
+    
+    
+    <category term="linux" scheme="http://jermainn.github.io/tags/linux/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>PPT模板网站推荐</title>
+    <link href="http://jermainn.github.io/p/53034.html"/>
+    <id>http://jermainn.github.io/p/53034.html</id>
+    <published>2021-02-02T13:27:48.000Z</published>
+    <updated>2021-02-02T13:27:48.000Z</updated>
+    
+    
+    <summary type="html">&lt;h2 id=&quot;0-说明&quot;&gt;&lt;a href=&quot;#0-说明&quot; class=&quot;headerlink&quot; title=&quot;0 说明&quot;&gt;&lt;/a&gt;0 说明&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;PPT已经成为学习、工作、展示等不可或缺的工具；&lt;/li&gt;
+&lt;li&gt;对所述内容进行展示与总结，可以提高彼此交流的效率；&lt;/li&gt;
+&lt;li&gt;下面推荐一些PPT模板网站。&lt;/li&gt;
+&lt;/ul&gt;</summary>
+    
+    
+    
+    
+    <category term="PPT模板" scheme="http://jermainn.github.io/tags/PPT%E6%A8%A1%E6%9D%BF/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>论文解读--Bidirectional Learning for Domain Adaptation of Semantic Segmentation</title>
+    <link href="http://jermainn.github.io/p/2717.html"/>
+    <id>http://jermainn.github.io/p/2717.html</id>
+    <published>2021-01-29T01:22:36.000Z</published>
+    <updated>2021-01-29T01:22:36.000Z</updated>
+    
+    
+    <summary type="html">&lt;h2 id=&quot;0-说明&quot;&gt;&lt;a href=&quot;#0-说明&quot; class=&quot;headerlink&quot; title=&quot;0 说明&quot;&gt;&lt;/a&gt;0 说明&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;论文解读第二篇；&lt;/li&gt;
+&lt;li&gt;《Bidirectional Learning for Domain Adaptation of Semantic Segmentation》来自于CVPR 2019学术会议论文。&lt;/li&gt;
+&lt;/ul&gt;</summary>
+    
+    
+    
+    
+    <category term="论文" scheme="http://jermainn.github.io/tags/%E8%AE%BA%E6%96%87/"/>
+    
+    <category term="语义分割" scheme="http://jermainn.github.io/tags/%E8%AF%AD%E4%B9%89%E5%88%86%E5%89%B2/"/>
+    
+    <category term="域适应" scheme="http://jermainn.github.io/tags/%E5%9F%9F%E9%80%82%E5%BA%94/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>markdown使用</title>
+    <link href="http://jermainn.github.io/p/61039.html"/>
+    <id>http://jermainn.github.io/p/61039.html</id>
+    <published>2021-01-24T12:25:10.000Z</published>
+    <updated>2021-01-24T12:25:10.000Z</updated>
+    
+    
+    <summary type="html">&lt;h2 id=&quot;0-说明&quot;&gt;&lt;a href=&quot;#0-说明&quot; class=&quot;headerlink&quot; title=&quot;0 说明&quot;&gt;&lt;/a&gt;0 说明&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;markdown是一种轻量级的标记语言，非常方便进行文章排版，支持latex公式编辑显示。&lt;/li&gt;
+&lt;li&gt;可以算是一个程序员笔记的利器，支持许多的笔记软件，方便好用。&lt;/li&gt;
+&lt;/ul&gt;</summary>
+    
+    
+    
+    
+    <category term="markdown" scheme="http://jermainn.github.io/tags/markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>论文解读--Taking A Closer Look at Domain Shift: Category-level Adversaries for Semantics Consistent Domain Adaptation</title>
+    <link href="http://jermainn.github.io/p/60859.html"/>
+    <id>http://jermainn.github.io/p/60859.html</id>
+    <published>2021-01-22T10:02:41.000Z</published>
+    <updated>2021-01-22T10:02:41.000Z</updated>
+    
+    
+    <summary type="html">&lt;h2 id=&quot;0-说明&quot;&gt;&lt;a href=&quot;#0-说明&quot; class=&quot;headerlink&quot; title=&quot;0 说明&quot;&gt;&lt;/a&gt;0 说明&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;由于毕业设计需要，进行相关论文的学习&lt;/li&gt;
+&lt;li&gt;论文解读第一篇: Taking A Closer Look at Domain Shift: Category-level Adversaries for Semantics Consistent Domain Adaptation&lt;/li&gt;
+&lt;/ul&gt;</summary>
+    
+    
+    
+    
+    <category term="论文" scheme="http://jermainn.github.io/tags/%E8%AE%BA%E6%96%87/"/>
+    
+    <category term="语义分割" scheme="http://jermainn.github.io/tags/%E8%AF%AD%E4%B9%89%E5%88%86%E5%89%B2/"/>
+    
+    <category term="深度学习" scheme="http://jermainn.github.io/tags/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Markdown中公式的使用</title>
+    <link href="http://jermainn.github.io/p/23853.html"/>
+    <id>http://jermainn.github.io/p/23853.html</id>
+    <published>2020-03-10T12:24:04.000Z</published>
+    <updated>2020-03-10T12:24:04.000Z</updated>
+    
+    
+    <summary type="html">&lt;h2 id=&quot;0-说明&quot;&gt;&lt;a href=&quot;#0-说明&quot; class=&quot;headerlink&quot; title=&quot;0. 说明&quot;&gt;&lt;/a&gt;0. 说明&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;学习中使用Markdown记笔记，少不了使用公式；&lt;/li&gt;
+&lt;li&gt;本次主要说明基本公式的使用，之后会继续更新。&lt;/li&gt;
+&lt;/ul&gt;</summary>
+    
+    
+    
+    
+    <category term="Markdown" scheme="http://jermainn.github.io/tags/Markdown/"/>
+    
+    <category term="公式" scheme="http://jermainn.github.io/tags/%E5%85%AC%E5%BC%8F/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Hexo主题添加网页访问计数功能</title>
+    <link href="http://jermainn.github.io/p/55524.html"/>
+    <id>http://jermainn.github.io/p/55524.html</id>
+    <published>2020-03-09T14:24:29.000Z</published>
+    <updated>2020-03-09T14:24:29.000Z</updated>
+    
+    
+    <summary type="html">&lt;h2 id=&quot;0-说明&quot;&gt;&lt;a href=&quot;#0-说明&quot; class=&quot;headerlink&quot; title=&quot;0. 说明&quot;&gt;&lt;/a&gt;0. 说明&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;添加不蒜子访问计数&lt;/li&gt;
+&lt;li&gt;以Hexo的yilia主题为例子&lt;/li&gt;
+&lt;/ul&gt;</summary>
+    
+    
+    
+    
+    <category term="Hexo" scheme="http://jermainn.github.io/tags/Hexo/"/>
+    
+    <category term="不蒜子" scheme="http://jermainn.github.io/tags/%E4%B8%8D%E8%92%9C%E5%AD%90/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>逻辑斯蒂回归与Softmax回归的极大似然估计</title>
+    <link href="http://jermainn.github.io/p/11737.html"/>
+    <id>http://jermainn.github.io/p/11737.html</id>
+    <published>2020-03-08T14:56:46.000Z</published>
+    <updated>2020-03-08T14:56:46.000Z</updated>
+    
+    
+    <summary type="html">&lt;h2 id=&quot;0-说明&quot;&gt;&lt;a href=&quot;#0-说明&quot; class=&quot;headerlink&quot; title=&quot;0. 说明&quot;&gt;&lt;/a&gt;0. 说明&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;使用极大似然估计(i.i.d independent and identically distributed)&lt;/li&gt;
+&lt;li&gt;推导逻辑斯蒂回归和Softmax回归用于分类问题的目标函数&lt;/li&gt;
+&lt;/ul&gt;</summary>
+    
+    
+    
+    
+    <category term="机器学习" scheme="http://jermainn.github.io/tags/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/"/>
+    
+    <category term="极大似然估计" scheme="http://jermainn.github.io/tags/%E6%9E%81%E5%A4%A7%E4%BC%BC%E7%84%B6%E4%BC%B0%E8%AE%A1/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Hexo博客添加字数统计和阅读时长</title>
+    <link href="http://jermainn.github.io/p/25241.html"/>
+    <id>http://jermainn.github.io/p/25241.html</id>
+    <published>2020-03-07T15:32:36.000Z</published>
+    <updated>2020-03-07T15:32:36.000Z</updated>
+    
+    
+    <summary type="html">&lt;h2 id=&quot;0-说明&quot;&gt;&lt;a href=&quot;#0-说明&quot; class=&quot;headerlink&quot; title=&quot;0. 说明&quot;&gt;&lt;/a&gt;0. 说明&lt;/h2&gt;&lt;p&gt;hexo-wordcount 插件提供了字数统计和阅读时长预计功能，项目地址为：&lt;a href=&quot;https://www.npmjs.com/package/hexo-wordcount&quot;&gt;hexo-wordcount&lt;/a&gt;&lt;/p&gt;</summary>
+    
+    
+    
+    
+    <category term="Hexo" scheme="http://jermainn.github.io/tags/Hexo/"/>
+    
+    <category term="wordcount" scheme="http://jermainn.github.io/tags/wordcount/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>使用Hexo部署一个属于自己的博客</title>
+    <link href="http://jermainn.github.io/p/60899.html"/>
+    <id>http://jermainn.github.io/p/60899.html</id>
+    <published>2020-03-05T14:39:09.000Z</published>
+    <updated>2020-03-05T14:39:09.000Z</updated>
+    
+    
+    <summary type="html">&lt;h2 id=&quot;0-说明&quot;&gt;&lt;a href=&quot;#0-说明&quot; class=&quot;headerlink&quot; title=&quot;0. 说明&quot;&gt;&lt;/a&gt;0. 说明&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;本次配置使用的环境为：deepin 15.11桌面版&lt;/li&gt;
+&lt;li&gt;其他操作系统类似&lt;/li&gt;
+&lt;/ul&gt;</summary>
+    
+    
+    
+    
+    <category term="Hexo" scheme="http://jermainn.github.io/tags/Hexo/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>First Blog</title>
+    <link href="http://jermainn.github.io/p/45015.html"/>
+    <id>http://jermainn.github.io/p/45015.html</id>
+    <published>2020-03-04T15:41:29.000Z</published>
+    <updated>2020-03-04T15:41:29.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;自己的博客基本搭建完成，接下来进行部署即可。&lt;/p&gt;</summary>
+    
+    
+    
+    
+  </entry>
+  
+</feed>
